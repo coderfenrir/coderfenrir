@@ -1,33 +1,43 @@
-# Merhaba, ben coderfenrir 👋
+<p align="center">
+  <img src="https://coderfenrir.github.io/logo.jpg" alt="coderfenrir logosu" width="160" />
+</p>
 
-### Türkiye'de tutkulu bir yazılım geliştiricisiyim.
+<h1 align="center">Merhaba, ben coderfenrir 👋</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=coderfenrir&label=Profil%20Ziyareti&color=0e75b6&style=flat-square" alt="coderfenrir" />
+  <b>Türkiye'den tutkulu bir yazılım geliştiricisi</b><br />
+  C# · Python · Linux · Siber güvenlik
+</p>
+
+<p align="center">
+  <a href="https://coderfenrir.github.io"><img src="https://img.shields.io/badge/Web_Sitem-6B2A9E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Web sitem" /></a>
+  <a href="https://instagram.com/coderfenrir"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.buymeacoffee.com/coderfenrir"><img src="https://img.shields.io/badge/Bana_Kahve_Ismarla-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Bana kahve ısmarla" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=coderfenrir&label=Profil%20Ziyareti&color=6b2a9e&style=flat-square" alt="Profil ziyareti sayacı" />
 </p>
 
 ---
 
 ## 🚀 Hakkımda
 
-- 💻 Temelde **C#** ve **Python** geliştirme üzerine odaklanıyorum.
-- 🐧 **Linux** ekosistemini ve açık kaynak dünyasını seviyorum.
-- ⚡ Sürekli yeni teknolojiler öğrenmeye ve kendimi geliştirmeye çalışıyorum.
+```python
+class CoderFenrir:
+    konum      = "Türkiye"
+    odak       = ["C#", "Python"]
+    sevdikleri = ["Linux", "açık kaynak"]
+    ilgi       = ["siber güvenlik", "etik hacking"]
+    hedef      = "Sürekli öğrenmek ve kendimi geliştirmek"
+```
 
 ---
 
 ## 🛠️ Yetkinlikler & Araçlar
 
-<p align="left">
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="45" height="45"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="45" height="45"/>
-  </a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,py,linux,kali,git,github" alt="C#, Python, Linux, Kali, Git, GitHub" />
 </p>
 
 ---
@@ -35,30 +45,14 @@
 ## 📊 GitHub İstatistiklerim
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=coderfenrir&theme=radical&column=7" alt="coderfenrir kupa" />
-  </a>
+  <img src="https://github-stats-extended.vercel.app/api?username=coderfenrir&show_icons=true&locale=tr&theme=radical" alt="GitHub istatistikleri" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=coderfenrir&layout=compact&locale=tr&theme=radical" alt="En çok kullanılan diller" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=coderfenrir&show_icons=true&locale=tr&theme=radical" alt="coderfenrir Genel İstatistikler" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=coderfenrir&show_icons=true&locale=tr&layout=compact&theme=radical" alt="coderfenrir En Çok Kullanılan Diller" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=coderfenrir&theme=radical" alt="coderfenrir Streak" />
+  <img src="https://streak-stats.demolab.com/?user=coderfenrir&theme=radical&locale=tr" alt="Katkı serisi" />
 </p>
 
 ---
 
-## 🤝 Benimle İletişime Geçin & Destek
-
-<p align="left">
-  <a href="https://instagram.com/coderfenrir" target="blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="coderfenrir instagram" height="35" width="35" />
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.buymeacoffee.com/coderfenrir" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Bana Kahve Ismarla" height="35" style="vertical-align: middle;" />
-  </a>
-</p>
+<p align="center">⭐ Projelerimi beğendiysen yıldız bırakmayı unutma!</p>
