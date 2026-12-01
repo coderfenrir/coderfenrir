@@ -1,70 +1,34 @@
 <p align="center">
-  <img src="https://coderfenrir.github.io/logo.jpg?v=2" alt="coderfenrir logosu" width="160" />
-</p>
-
-<h1 align="center">Merhaba, ben coderfenrir 👋</h1>
-
-<p align="center">
-  <b>Türkiye'den tutkulu bir yazılım geliştiricisi</b><br />
-  C# · Python · Linux · Siber güvenlik
+  <img src="banner.svg" alt="coderfenrir: yazılım geliştirici, C#, Python, Linux ve siber güvenlik" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://coderfenrir.github.io"><img src="https://img.shields.io/badge/Web_Sitem-E85D04?style=for-the-badge&logo=githubpages&logoColor=white" alt="Web sitem" /></a>
-  <a href="https://instagram.com/coderfenrir"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://www.buymeacoffee.com/coderfenrir"><img src="https://img.shields.io/badge/Bana_Kahve_Ismarla-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Bana kahve ısmarla" /></a>
+  <a href="https://instagram.com/coderfenrir"><img src="https://img.shields.io/badge/Instagram-0A0502?style=for-the-badge&logo=instagram&logoColor=FF7A1F" alt="Instagram" /></a>
+  <a href="https://www.buymeacoffee.com/coderfenrir"><img src="https://img.shields.io/badge/Bana_Kahve_Ismarla-0A0502?style=for-the-badge&logo=buymeacoffee&logoColor=FF7A1F" alt="Bana kahve ısmarla" /></a>
 </p>
+
+## 🐺 Hakkımda
+
+~~~bash
+root@coderfenrir:~# whoami
+Türkiye'den tutkulu bir yazılım geliştiricisi
+
+root@coderfenrir:~# cat odak.txt
+C# ve Python ile geliştirme
+
+root@coderfenrir:~# cat ilgi.txt
+Linux, açık kaynak, siber güvenlik, etik hacking
+
+root@coderfenrir:~# cat hedef.txt
+Sürekli öğrenmek ve kendimi geliştirmek
+~~~
+
+## ⚔️ Yetkinlikler & Araçlar
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=coderfenrir&label=Profil%20Ziyareti&color=e85d04&style=flat-square" alt="Profil ziyareti sayacı" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,linux,kali,git,github" alt="C#, .NET, Python, Linux, Kali, Git, GitHub" />
 </p>
-
----
-
-## 🚀 Hakkımda
-
-```python
-class CoderFenrir:
-    konum      = "Türkiye"
-    odak       = ["C#", "Python"]
-    sevdikleri = ["Linux", "açık kaynak"]
-    ilgi       = ["siber güvenlik", "etik hacking"]
-    hedef      = "Sürekli öğrenmek ve kendimi geliştirmek"
-```
-
----
-
-## 🛠️ Yetkinlikler & Araçlar
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,py,linux,kali,git,github" alt="C#, Python, Linux, Kali, Git, GitHub" />
-</p>
-
----
-
-## 💻 Projelerim
-
-<table>
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/coderfenrir/sistem-izleme-paneli"><img src="https://coderfenrir.github.io/proje-panel.jpg" alt="Sistem İzleme Paneli" width="100%" /></a>
-      <br /><b><a href="https://github.com/coderfenrir/sistem-izleme-paneli">Sistem İzleme Paneli</a></b>
-      <br />C# ile canlı terminal paneli
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/coderfenrir/tas-kagit-makas"><img src="https://coderfenrir.github.io/proje-tkm.jpg" alt="Taş Kağıt Makas" width="100%" /></a>
-      <br /><b><a href="https://github.com/coderfenrir/tas-kagit-makas">Taş Kağıt Makas</a></b>
-      <br />Bota karşı mini C# oyunu
-    </td>
-    <td align="center" width="33%" valign="top">
-      <a href="https://github.com/coderfenrir/birthday-galaxy"><img src="https://coderfenrir.github.io/proje-birthday.jpg" alt="Birthday Galaxy" width="100%" /></a>
-      <br /><b><a href="https://github.com/coderfenrir/birthday-galaxy">Birthday Galaxy</a></b>
-      <br />Animasyonlu doğum günü sürprizi<br /><a href="https://coderfenrir.github.io/birthday-galaxy/">Canlı demo</a>
-    </td>
-  </tr>
-</table>
-
----
 
 ## 📊 GitHub İstatistiklerim
 
@@ -79,4 +43,6 @@ class CoderFenrir:
 
 ---
 
-<p align="center">⭐ Projelerimi beğendiysen yıldız bırakmayı unutma!</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=coderfenrir&label=Profil%20Ziyareti&color=e85d04&style=flat-square" alt="Profil ziyareti sayacı" />
+</p>
