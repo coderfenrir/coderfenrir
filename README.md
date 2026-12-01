@@ -10,19 +10,35 @@
 
 ## 🐺 Hakkımda
 
-~~~bash
-root@coderfenrir:~# whoami
-Türkiye'den tutkulu bir yazılım geliştiricisi
+> **Merhaba!** Ben Fenrir, Türkiye'den tutkulu bir yazılım geliştiricisiyim.
+> Kod yazmayı, sistemlerin nasıl çalıştığını keşfetmeyi ve her gün yeni bir şey öğrenmeyi seviyorum.
 
-root@coderfenrir:~# cat odak.txt
-C# ve Python ile geliştirme
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <h3>💻</h3>
+      <b>Geliştirme</b><br />
+      <sub>C# ve Python ile<br />uygulama ve araçlar</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🛡️</h3>
+      <b>Siber Güvenlik</b><br />
+      <sub>Etik hacking ve<br />güvenlik araştırmaları</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🐧</h3>
+      <b>Linux</b><br />
+      <sub>Kali Linux ve<br />açık kaynak dünyası</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>🚀</h3>
+      <b>Hedefim</b><br />
+      <sub>Sürekli öğrenmek ve<br />kendimi geliştirmek</sub>
+    </td>
+  </tr>
+</table>
 
-root@coderfenrir:~# cat ilgi.txt
-Linux, açık kaynak, siber güvenlik, etik hacking
-
-root@coderfenrir:~# cat hedef.txt
-Sürekli öğrenmek ve kendimi geliştirmek
-~~~
+<p align="center"><i>“Güvenli bir dijital dünya, meraklı zihinlerle başlar.”</i></p>
 
 ## ⚔️ Yetkinlikler & Araçlar
 
